@@ -1,17 +1,11 @@
-# LCSD SmartPLAY Tennis Court Discord Monitor
 
-Monitors Hong Kong LCSD SmartPLAY tennis court availability using the official [DATA.GOV.HK Open Data API](https://data.gov.hk/en-data/dataset/hk-lcsd-facility-facility-tcvenue) (updated every 5 minutes) and sends Discord notifications when matching courts become available.
-
-- **Zero dependencies**: Uses Python 3 standard library only.
-- **No login / CAPTCHA / scraping**: Uses the official public Open Data feed, staying compliant with SmartPLAY's Conditions of Use.
-- **Deduplicated alerts**: Tracks seen slots in `state.json` so you are only notified when a slot newly opens up.
 
 ## Quick Start
 
 1. **Create a Discord Webhook**:
    - Open your Discord server -> **Channel Settings** (gear icon) -> **Integrations** -> **Webhooks** -> **New Webhook** -> **Copy Webhook URL**.
 
-2. **List all LCSD tennis venues** (to find exact venue names):
+2. **List all tennis venues** (to find exact venue names):
    ```bash
    python3 monitor.py --list-venues
    ```
