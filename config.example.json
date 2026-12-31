@@ -1,0 +1,18 @@
+{
+  "discord_webhook_url": "https://discord.com/api/webhooks/YOUR_WEBHOOK_ID/YOUR_WEBHOOK_TOKEN",
+  "venues": [
+    "Victoria Park",
+    "Bowen Road"
+  ],
+  "districts": [],
+  "dates": [],
+  "days_of_week": [
+    "Saturday",
+    "Sunday"
+  ],
+  "start_time": "18:00",
+  "end_time": "22:00",
+  "exact_start_times": [],
+  "min_courts": 1,
+  "poll_interval_seconds": 300
+}

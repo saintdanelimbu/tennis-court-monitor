@@ -1,0 +1,39 @@
+name: SmartPLAY Tennis Monitor
+
+on:
+  schedule:
+    # Runs every 5 minutes (UTC)
+    - cron: "*/5 * * * *"
+  workflow_dispatch: # Allows manual "Run workflow" trigger
+
+jobs:
+  check-courts:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Restore state.json for deduplication
+        uses: actions/cache/restore@v4
+        with:
+          path: state.json
+          key: smartplay-state-${{ github.run_id }}
+          restore-keys: |
+            smartplay-state-
+
+      - name: Run SmartPLAY monitor
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+        run: python3 monitor.py --once --config config.github.json
+
+      - name: Save state.json
+        if: always()
+        uses: actions/cache/save@v4
+        with:
+          path: state.json
+          key: smartplay-state-${{ github.run_id }}

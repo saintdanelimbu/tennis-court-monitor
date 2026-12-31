@@ -1,0 +1,24 @@
+{
+  "discord_webhook_url": "",
+  "booking_url": "https://www.smartplay.lcsd.gov.hk/home",
+  "venues": [
+    "Quarry Bay Park",
+    "Sai Wan Ho Playground",
+    "Chai Wan Park"
+  ],
+  "districts": [],
+  "dates": [],
+  "days_of_week": [
+    "Tuesday",
+    "Wednesday"
+  ],
+  "start_time": "08:00",
+  "end_time": "11:00",
+  "exact_start_times": [
+    "08:00",
+    "09:00",
+    "10:00"
+  ],
+  "min_courts": 1,
+  "poll_interval_seconds": 300
+}
