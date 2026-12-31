@@ -1,10 +1,7 @@
 name: SmartPLAY Tennis Monitor
 
 on:
-  schedule:
-    # Runs every 5 minutes (UTC)
-    - cron: "*/5 * * * *"
-  workflow_dispatch: # Allows manual "Run workflow" trigger
+  workflow_dispatch: # Triggered every 5 mins by cron-job.org (or manually)
 
 jobs:
   check-courts:
