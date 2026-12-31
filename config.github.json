@@ -12,12 +12,14 @@
     "Tuesday",
     "Wednesday"
   ],
-  "start_time": "08:00",
-  "end_time": "11:00",
+  "start_time": "",
+  "end_time": "",
   "exact_start_times": [
     "08:00",
     "09:00",
-    "10:00"
+    "10:00",
+    "20:00",
+    "21:00"
   ],
   "min_courts": 1,
   "poll_interval_seconds": 300
